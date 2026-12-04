@@ -7,39 +7,43 @@ redirect_from:
   - /about.html
 ---
 
-I am a **Senior Lecturer in Printing Technology** at the Faculty of Art & Design, Universiti Teknologi MARA (UiTM), Cawangan Selangor, Kampus Puncak Alam.
+**Printing technology · Research · Education**
 
-My work focuses on printing technology, print-production systems, digital prepress workflows, and print quality control. I also study how artificial intelligence, technological change, and workforce development are shaping printing and related manufacturing industries in Malaysia.
+I am a Senior Lecturer in Printing Technology at the Faculty of Art & Design, Universiti Teknologi MARA (UiTM), Cawangan Selangor, Kampus Puncak Alam.
 
-## Research interests
+My work connects printing research with the practical needs of production and education. I focus on print quality, digital prepress workflows, production systems and the changing needs of Malaysia’s printing industry.
 
-- Artificial intelligence adoption in printing and manufacturing
-- Digital prepress workflows, PDF standards, and production systems
-- Print quality evaluation, proofing, and process control
-- Printing-industry competitiveness and technological transition
-- Printing education, workforce development, and industry collaboration
+[Explore research]({{ site.baseurl }}/research/) · [Teaching & supervision]({{ site.baseurl }}/teaching/) · [Curriculum vitae]({{ site.baseurl }}/cv/)
 
-## Selected work
+## Explore my work
+
+### PrintQC Lab
+
+An open learning toolkit for students and educators to explore print-quality measurement and process control. Interactive tools cover solid ink density (SID), tone value increase (TVI), CIELAB colour validation, dot uniformity and laboratory scenario simulation.
+
+**Recognition:** Gold Award, Teaching & Learning Innovation Product Pitching Competition, eCONDEV 2026.
+
+[Open PrintQC Lab]({{ site.baseurl }}/printqc-lab/)
 
 ### Malaysia Printing Industry Monitor
 
-A data-based resource tracking sales, employment, and wages in Malaysia’s printing industry from 2019 to 2025.
+A data-based resource tracking sales, employment, wages and productivity in Malaysia’s printing industry from 2019 to 2025.
 
-[View the industry monitor]({{ site.baseurl }}/monitor.html)
+[Explore industry statistics]({{ site.baseurl }}/monitor.html) · [Browse printing firms directory]({{ site.baseurl }}/printing-directory/)
 
-### PrintQC Lab: interactive print-quality learning
+### Research and industry development
 
-An open learning toolkit supporting Solid Ink Density (SID), Tone Value Increase (TVI), CIELAB colour validation, dot uniformity, and laboratory scenario simulation.
+My research examines how technology, production practices and workforce development influence the printing industry, with particular attention to artificial intelligence adoption in printing and manufacturing.
 
-[Open the PrintQC Lab toolkit]({{ site.baseurl }}/printqc-lab/)
+[Explore research and publications]({{ site.baseurl }}/research/)
 
-[View teaching and supervision]({{ site.baseurl }}/teaching/)
+## Research interests
 
-### Artificial intelligence adoption in printing
-
-Research examining industrial AI applications and the financial, technical, and organisational challenges influencing adoption.
-
-[View teaching and supervision]({{ site.baseurl }}/teaching/)
+- Print quality evaluation, proofing and process control
+- Digital prepress workflows, PDF standards and production systems
+- Artificial intelligence adoption in printing and manufacturing
+- Printing-industry competitiveness and technological change
+- Printing education, workforce development and industry collaboration
 
 ## Selected publications
 
@@ -58,6 +62,12 @@ An Approach to Quality-Managed Proofing.
 *IEEE Symposium on Computer Applications & Industrial Electronics.*  
 [View publication](https://doi.org/10.1109/ISCAIE57739.2023.10165452)
 
-## Institutional membership
+[More research and publications]({{ site.baseurl }}/research/)
+
+## Academic and professional engagement
 
 Universiti Teknologi MARA (UiTM) is an Educational Member of the **Ghent Workgroup (GWG)**, an international organisation supporting standards and best practices for graphic-arts workflows.
+
+[Service & engagement]({{ site.baseurl }}/service/) · [Professional resources]({{ site.baseurl }}/resources/)
+
+For academic enquiries and research collaboration, please contact me at [yusuf595@uitm.edu.my](mailto:yusuf595@uitm.edu.my).
