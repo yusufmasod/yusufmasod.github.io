@@ -1,0 +1,328 @@
+{
+  "group": [
+    {
+      "work-summary": [
+        {
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "10.1007/978-981-287-332-3_56"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "part-of",
+                "external-id-type": "doi",
+                "external-id-url": null,
+                "external-id-value": "10.1007/978-981-287-332-3_56"
+              },
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "2-s2.0-84955420583"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "eid",
+                "external-id-url": null,
+                "external-id-value": "2-s2.0-84955420583"
+              }
+            ]
+          },
+          "journal-title": {
+            "value": "International Colloquium of Art and Design Education Research (i-CADER 2014)"
+          },
+          "publication-date": {
+            "day": null,
+            "month": null,
+            "year": {
+              "value": "2016"
+            }
+          },
+          "put-code": 61596109,
+          "title": {
+            "subtitle": null,
+            "title": {
+              "value": "An overview of the book printing and publishing industry in Malaysia"
+            },
+            "translated-title": null
+          },
+          "type": "book-chapter",
+          "url": {
+            "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84955420583&partnerID=MN8TOARS"
+          }
+        }
+      ]
+    },
+    {
+      "work-summary": [
+        {
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "10.1007/978-981-287-332-3_4"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "part-of",
+                "external-id-type": "doi",
+                "external-id-url": null,
+                "external-id-value": "10.1007/978-981-287-332-3_4"
+              },
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "2-s2.0-84955333520"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "eid",
+                "external-id-url": null,
+                "external-id-value": "2-s2.0-84955333520"
+              }
+            ]
+          },
+          "journal-title": {
+            "value": "International Colloquium of Art and Design Education Research (i-CADER 2014)"
+          },
+          "publication-date": {
+            "day": null,
+            "month": null,
+            "year": {
+              "value": "2016"
+            }
+          },
+          "put-code": 61596110,
+          "title": {
+            "subtitle": null,
+            "title": {
+              "value": "Microscopic image and text examination of conventional and digital printouts"
+            },
+            "translated-title": null
+          },
+          "type": "book-chapter",
+          "url": {
+            "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84955333520&partnerID=MN8TOARS"
+          }
+        }
+      ]
+    },
+    {
+      "work-summary": [
+        {
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "10.1109/beiac.2013.6560124"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "doi",
+                "external-id-url": null,
+                "external-id-value": "10.1109/BEIAC.2013.6560124"
+              },
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "2-s2.0-84883075274"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "eid",
+                "external-id-url": null,
+                "external-id-value": "2-s2.0-84883075274"
+              }
+            ]
+          },
+          "journal-title": {
+            "value": "BEIAC 2013 - 2013 IEEE Business Engineering and Industrial Applications Colloquium"
+          },
+          "publication-date": {
+            "day": null,
+            "month": null,
+            "year": {
+              "value": "2013"
+            }
+          },
+          "put-code": 61596114,
+          "title": {
+            "subtitle": null,
+            "title": {
+              "value": "ATR-FTIR and UV/Vis spectrophotometric analyses of alpha-amylase bioactive paper"
+            },
+            "translated-title": null
+          },
+          "type": "conference-paper",
+          "url": {
+            "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84883075274&partnerID=MN8TOARS"
+          }
+        }
+      ]
+    },
+    {
+      "work-summary": [
+        {
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "10.1109/beiac.2013.6560159"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "doi",
+                "external-id-url": null,
+                "external-id-value": "10.1109/BEIAC.2013.6560159"
+              },
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "2-s2.0-84883111961"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "eid",
+                "external-id-url": null,
+                "external-id-value": "2-s2.0-84883111961"
+              }
+            ]
+          },
+          "journal-title": {
+            "value": "BEIAC 2013 - 2013 IEEE Business Engineering and Industrial Applications Colloquium"
+          },
+          "publication-date": {
+            "day": null,
+            "month": null,
+            "year": {
+              "value": "2013"
+            }
+          },
+          "put-code": 61596112,
+          "title": {
+            "subtitle": null,
+            "title": {
+              "value": "Digital data exchange in digital prepress technology: The adoption of a new standards"
+            },
+            "translated-title": null
+          },
+          "type": "conference-paper",
+          "url": {
+            "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84883111961&partnerID=MN8TOARS"
+          }
+        }
+      ]
+    },
+    {
+      "work-summary": [
+        {
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "10.1109/isbeia.2012.6422995"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "doi",
+                "external-id-url": null,
+                "external-id-value": "10.1109/ISBEIA.2012.6422995"
+              },
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "2-s2.0-84874387896"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "eid",
+                "external-id-url": null,
+                "external-id-value": "2-s2.0-84874387896"
+              }
+            ]
+          },
+          "journal-title": {
+            "value": "ISBEIA 2012 - IEEE Symposium on Business, Engineering and Industrial Applications"
+          },
+          "publication-date": {
+            "day": null,
+            "month": null,
+            "year": {
+              "value": "2012"
+            }
+          },
+          "put-code": 61596111,
+          "title": {
+            "subtitle": null,
+            "title": {
+              "value": "Identifying key digital prepress competence requirements for printing technology workforce"
+            },
+            "translated-title": null
+          },
+          "type": "conference-paper",
+          "url": {
+            "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84874387896&partnerID=MN8TOARS"
+          }
+        }
+      ]
+    },
+    {
+      "work-summary": [
+        {
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "10.1109/chuser.2011.6163791"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "doi",
+                "external-id-url": null,
+                "external-id-value": "10.1109/CHUSER.2011.6163791"
+              },
+              {
+                "external-id-normalized": {
+                  "transient": true,
+                  "value": "2-s2.0-84858987431"
+                },
+                "external-id-normalized-error": null,
+                "external-id-relationship": "self",
+                "external-id-type": "eid",
+                "external-id-url": null,
+                "external-id-value": "2-s2.0-84858987431"
+              }
+            ]
+          },
+          "journal-title": {
+            "value": "2011 IEEE Colloquium on Humanities, Science and Engineering, CHUSER 2011"
+          },
+          "publication-date": {
+            "day": null,
+            "month": null,
+            "year": {
+              "value": "2011"
+            }
+          },
+          "put-code": 61596113,
+          "title": {
+            "subtitle": null,
+            "title": {
+              "value": "The study on the roles of electronic artwork pre-flight checking in digital prepress workflow"
+            },
+            "translated-title": null
+          },
+          "type": "conference-paper",
+          "url": {
+            "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84858987431&partnerID=MN8TOARS"
+          }
+        }
+      ]
+    }
+  ]
+}
