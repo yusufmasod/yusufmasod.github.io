@@ -33,3 +33,17 @@ This research considers how technological change affects industry competitivenes
 
 - Masod, M. Y. (2026). Internship as Organizational Strategies: Talent, Tacit Knowledge and Identity Work in Malaysia’s Printing Industry. [View publication](https://doi.org/10.55197/qjssh.v6i6.891)
 - Masod, M. Y., & Zakaria, S. F. (2023). The Health and Outlook of the Printing Industry Post-Covid-19. [View publication](https://doi.org/10.14622/JPMTR-2225)
+
+## Publications from ORCID
+
+This list is updated automatically from my public ORCID record. Publications are shown newest first; the selected publications above remain available independently.
+
+<section id="orcid-publications" aria-label="Automatically updated publications">
+  <p id="orcid-publication-status" role="status" aria-live="polite">Loading publications from ORCID…</p>
+  <ul id="orcid-publication-list"></ul>
+  <noscript><p>Automatic display requires JavaScript. Please use my ORCID profile to see the full list.</p></noscript>
+</section>
+
+[View my ORCID profile](https://orcid.org/0000-0002-5843-3736)
+
+<script src="{{ site.baseurl }}/assets/js/orcid-publications.js" defer></script>
