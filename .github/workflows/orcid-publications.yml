@@ -1,0 +1,65 @@
+name: Refresh ORCID publications
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/orcid-publications.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: orcid-publications
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: master
+      - name: Retrieve public publication records
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          url = "https://pub.orcid.org/v3.0/0000-0002-5843-3736/works"
+          request = Request(url, headers={"Accept": "application/json", "User-Agent": "Academic-website-publications"})
+          with urlopen(request, timeout=30) as response:
+              data = json.load(response)
+          groups = data.get("group")
+          if not isinstance(groups, list):
+              raise ValueError("Unexpected ORCID response")
+          fields = ("title", "journal-title", "publication-date", "type", "external-ids", "url", "put-code")
+          clean = {"group": []}
+          for group in groups:
+              summaries = group.get("work-summary", [])
+              clean["group"].append({"work-summary": [{key: work.get(key) for key in fields} for work in summaries]})
+          path = Path("assets/data/orcid-works.json")
+          if not groups and path.exists() and json.loads(path.read_text()).get("group"):
+              raise ValueError("Empty response; preserving existing publication list")
+          path.parent.mkdir(parents=True, exist_ok=True)
+          path.write_text(json.dumps(clean, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+          PY
+      - name: Save only changed publication data
+        shell: bash
+        run: |
+          git add assets/data/orcid-works.json
+          if git diff --cached --quiet; then
+            echo "Publication records unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public ORCID publication records"
+          git pull --rebase origin master
+          git push origin HEAD:master
