@@ -134,3 +134,17 @@ dt { font-weight:700; } dd,.note,.tip { color:var(--muted); }
 .practice-job li + li { margin-top:.4rem; }
 .practice-submit { padding-left:1.25rem; margin:1rem 0 1.35rem; }
 @media(max-width:620px) { .practice-jobs { grid-template-columns:1fr; } .lab-nav { gap:.25rem .75rem; } }
+
+.detail-grid-wide > div { display:contents; }
+.detail-grid-wide .detail-title { grid-column:1; grid-row:1; padding-bottom:0; }
+.detail-grid-wide .download-panel { grid-column:2; grid-row:1; }
+.detail-grid-wide .graphics { grid-column:1 / -1; grid-row:2; min-width:0; }
+.detail-grid-wide .graphics-table thead th:nth-child(1) { width:19%; }
+.detail-grid-wide .graphics-table thead th:nth-child(2) { width:27%; }
+.detail-grid-wide .graphics-table thead th:nth-child(3) { width:34%; }
+@media(max-width:700px) {
+  .detail-grid-wide { grid-template-columns:minmax(0,1fr); }
+  .detail-grid-wide .download-panel { grid-column:1; grid-row:2; }
+  .detail-grid-wide .graphics { grid-row:3; overflow-x:auto; }
+  .detail-grid-wide .graphics-table { min-width:42rem; }
+}
