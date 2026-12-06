@@ -112,3 +112,13 @@ dt { font-weight:700; } dd,.note,.tip { color:var(--muted); }
   .workflow-steps { grid-template-columns:1fr; }
   .workflow,.faq { padding-block:2.3rem; }
 }
+
+.detail h1 { font-size:clamp(2rem,4.1vw,3.65rem); overflow-wrap:anywhere; }
+.campaign { margin-top:1.35rem; }
+.campaign h2 { font-size:1.2rem; letter-spacing:-.02em; }
+.campaign .intro { margin-top:.35rem; }
+.graphics-table { width:100%; border-collapse:collapse; table-layout:fixed; margin-top:1rem; text-align:left; }
+.graphics-table th, .graphics-table td { padding:.72rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; }
+.graphics-table thead th { background:var(--mint); color:var(--accent); }
+.graphics-table td { color:var(--muted); }
+@media(max-width:620px) { .graphics-table th, .graphics-table td { padding:.65rem .5rem; } }
