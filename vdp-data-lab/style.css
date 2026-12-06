@@ -90,3 +90,25 @@ dt { font-weight:700; } dd,.note,.tip { color:var(--muted); }
   .header-label { display:none; }
 }
 
+
+.faq-link { font-weight:700; padding:.55rem .15rem; }
+.purpose { color:var(--muted); max-width:36rem; margin-top:.75rem; }
+.workflow, .faq { padding-block:3rem; }
+.workflow { border-bottom:1px solid var(--line); }
+.worked-example { background:var(--mint); border-left:4px solid var(--accent); padding:1rem 1.2rem; margin-top:1.2rem; max-width:51rem; }
+.worked-example p { margin-top:.25rem; }
+.workflow-steps { list-style:none; counter-reset:workflow; margin:1.35rem 0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem 1rem; }
+.workflow-steps li { counter-increment:workflow; display:flex; align-items:flex-start; gap:.85rem; padding:1rem; border:1px solid var(--line); background:white; border-radius:.55rem; }
+.workflow-steps li::before { content:counter(workflow); background:var(--mint); color:var(--accent); min-width:2rem; height:2rem; display:grid; place-items:center; border-radius:50%; font-weight:750; }
+.workflow-steps h3 { font-size:1.2rem; letter-spacing:-.02em; margin-top:.23rem; }
+.workflow-steps p { color:var(--muted); margin-top:.35rem; }
+.faq { border-top:1px solid var(--line); }
+.faq h2 { margin-bottom:1.15rem; }
+.faq details { max-width:51rem; border-bottom:1px solid var(--line); }
+.faq summary { cursor:pointer; padding:.85rem 0; font-weight:700; }
+.faq summary:focus-visible { outline:3px solid #7854c3; outline-offset:3px; }
+.faq details p { padding:0 0 1rem 1rem; color:var(--muted); }
+@media (max-width:620px) {
+  .workflow-steps { grid-template-columns:1fr; }
+  .workflow,.faq { padding-block:2.3rem; }
+}
